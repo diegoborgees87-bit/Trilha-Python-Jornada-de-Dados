@@ -17,5 +17,5 @@ print(f"Total de gols do Brasil: {total_gols}\n")
 
 media: float = total_gols / 3
 
-# O 2f é um round que determina duas casas decimais após a vírgula 
+# O .2f é um round que determina duas casas decimais após a vírgula 
 print(f"Média de gols por jogo: {media:.2f}\n")

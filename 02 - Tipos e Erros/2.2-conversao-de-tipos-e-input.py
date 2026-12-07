@@ -5,6 +5,7 @@ for jogo in range(1, 4):
     
     total_gols += gols
     
+    # O \n realiza um salto de linha entre os prints
     if gols == 0:
         print("O brasil não marcou nesse jogo\n")
     elif gols == 1:
@@ -16,4 +17,5 @@ print(f"Total de gols do Brasil: {total_gols}\n")
 
 media: float = total_gols / 3
 
+# O 2f é um round que determina duas casas decimais após a vírgula 
 print(f"Média de gols por jogo: {media:.2f}\n")
